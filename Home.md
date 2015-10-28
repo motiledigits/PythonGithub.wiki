@@ -1,1 +1,1 @@
-Welcome to the ControlsInReactjs wiki!
+Welcome to the PythonGithub wiki!
